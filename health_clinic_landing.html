@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Health Clinic Landing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f3fff8;
+        --ink: #123223;
+        --muted: #466959;
+        --line: #cde9d8;
+        --brand: #15803d;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: "Public Sans", sans-serif; background: var(--bg); color: var(--ink); }
+      .wrap { width: min(1100px, 92%); margin: 0 auto; }
+      nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+      .hero {
+        display: grid;
+        grid-template-columns: 1.1fr .9fr;
+        gap: 20px;
+        align-items: center;
+        min-height: 70vh;
+      }
+      h1 { font-family: "IBM Plex Serif", serif; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.07; margin: 0 0 12px; }
+      .sub { color: var(--muted); max-width: 56ch; }
+      .btn { border: 0; border-radius: 10px; padding: 11px 15px; font-weight: 700; background: var(--brand); color: #fff; }
+      .panel { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+      .doctor {
+        height: 130px;
+        border-radius: 12px;
+        margin-bottom: 10px;
+        background:
+          linear-gradient(130deg, rgba(7, 44, 28, .2), rgba(7, 44, 28, .08)),
+          url("https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80") center/cover;
+      }
+      .times { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+      .slot { border: 1px solid var(--line); border-radius: 9px; text-align: center; padding: 8px; }
+      .blocks { margin: 18px 0 50px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+      .faq { margin-bottom: 50px; }
+      .faq details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin-top: 8px; }
+      @media (max-width: 860px) { .hero { grid-template-columns: 1fr; min-height: auto; } }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <nav>
+        <strong>AUREA CLINIC</strong>
+        <button class="btn">Reservar cita</button>
+      </nav>
+      <section class="hero">
+        <article>
+          <h1>Atencion medica con agenda digital inmediata.</h1>
+          <p class="sub">Template ideal para clinicas privadas, odontologia o centros de especialidad con foco en confianza y conversion.</p>
+        </article>
+        <aside class="panel">
+          <div class="doctor"></div>
+          <h3 style="margin-top: 0">Agenda de hoy</h3>
+          <p style="color: var(--muted)">Selecciona horario disponible</p>
+          <div class="times">
+            <div class="slot">09:00</div><div class="slot">09:30</div><div class="slot">10:00</div>
+            <div class="slot">10:30</div><div class="slot">11:00</div><div class="slot">11:30</div>
+          </div>
+        </aside>
+      </section>
+      <section class="blocks">
+        <article class="card"><h4>Chequeo integral</h4><p>Diagnostico preventivo completo.</p></article>
+        <article class="card"><h4>Especialistas certificados</h4><p>Equipo con experiencia hospitalaria.</p></article>
+        <article class="card"><h4>Resultados en linea</h4><p>Acceso seguro a estudios y seguimiento.</p></article>
+        <article class="card"><h4>Soporte 24/7</h4><p>Atencion digital para dudas post consulta.</p></article>
+      </section>
+      <section class="faq">
+        <h3>FAQ Pacientes</h3>
+        <details><summary>¿Puedo reagendar?</summary><p>Si, desde portal paciente hasta 4 horas antes.</p></details>
+        <details><summary>¿Aceptan seguro?</summary><p>Trabajamos con aseguradoras nacionales y convenios empresariales.</p></details>
+      </section>
+    </main>
+  </body>
+  </html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile App Waitlist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Questrial&family=Clash+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #fff6f0;
+        --ink: #2a1c12;
+        --muted: #6d4f3d;
+        --brand: #ea580c;
+        --brand2: #facc15;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Questrial", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 84% 8%, rgba(239,95,41,.15), transparent 42%),
+          radial-gradient(circle at 0% 100%, rgba(255,159,69,.18), transparent 40%),
+          var(--bg);
+      }
+      .wrap { width: min(1080px, 92%); margin: 0 auto; padding: 28px 0 60px; }
+      .hero { display: grid; grid-template-columns: 1fr .9fr; gap: 18px; align-items: center; min-height: 74vh; }
+      h1 { font-family: "Clash Display", sans-serif; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.02; margin: 0 0 12px; }
+      .sub { color: var(--muted); max-width: 56ch; }
+      .waitlist {
+        margin-top: 14px;
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      input {
+        border: 1px solid #e7c8a9;
+        border-radius: 999px;
+        padding: 11px 14px;
+        width: min(360px, 100%);
+        font: inherit;
+      }
+      button {
+        border: 0;
+        border-radius: 999px;
+        padding: 11px 16px;
+        font-weight: 700;
+        background: linear-gradient(90deg, var(--brand), var(--brand2));
+        color: #fff;
+      }
+      .phone {
+        border: 1px solid #e7c8a9;
+        border-radius: 30px;
+        padding: 14px;
+        background: #fff;
+        width: min(310px, 100%);
+        margin: 0 auto;
+        box-shadow: 0 18px 35px rgba(102, 62, 31, 0.12);
+      }
+      .screen {
+        height: 540px;
+        border-radius: 20px;
+        background:
+          linear-gradient(180deg, rgba(255, 245, 230, .84), rgba(255,255,255,.95)),
+          url("https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=80") center/cover;
+        padding: 14px;
+      }
+      .chip { display: inline-block; font-size: 12px; background: #ffe7cf; border-radius: 999px; padding: 5px 8px; margin-right: 6px; }
+      .roadmap { margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+      .step { border: 1px solid #e7c8a9; border-radius: 12px; padding: 10px; background: #fffaf6; }
+      .step p { margin: 6px 0 0; color: var(--muted); }
+      @media (max-width: 860px) { .hero { grid-template-columns: 1fr; min-height: auto; } }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <article>
+          <h1>Track habits with an interface people actually enjoy.</h1>
+          <p class="sub">Template para pre-lanzamiento de app: perfecto para waitlist, beta privada o MVP mobile-first.</p>
+          <div class="waitlist">
+            <input type="email" placeholder="you@email.com" />
+            <button>Join waitlist</button>
+          </div>
+          <p style="color: var(--muted)">12,840 early users already inside.</p>
+          <div class="roadmap">
+            <div class="step"><strong>Beta privada</strong><p>Acceso inicial a 300 usuarios.</p></div>
+            <div class="step"><strong>Feedback loop</strong><p>Iteraciones quincenales con analytics.</p></div>
+            <div class="step"><strong>Launch</strong><p>Publicacion en App Store y Play Store.</p></div>
+          </div>
+        </article>
+        <aside class="phone">
+          <div class="screen">
+            <span class="chip">Streak +7</span><span class="chip">Focus</span>
+            <h3>Daily plan</h3>
+            <p>Morning run</p>
+            <p>Deep work block</p>
+            <p>Reading 20 min</p>
+            <p style="margin-top: 30px; color: var(--muted)">Beautiful UI + high retention loops.</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </body>
+  </html>

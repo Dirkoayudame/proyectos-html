@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative Portfolio Grid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Epilogue:wght@400;600;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f6f8f0;
+        --ink: #1e2411;
+        --muted: #5f6648;
+        --line: #dce2c8;
+        --accent: #6b7a11;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Epilogue", sans-serif; }
+      .wrap { width: min(1120px, 92%); margin: 0 auto; padding: 26px 0 60px; }
+      header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+      .tag { font-family: "Space Mono", monospace; font-size: 12px; letter-spacing: .06em; color: var(--muted); }
+      h1 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.08; margin: 0 0 16px; max-width: 18ch; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 10px;
+      }
+      .tile {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 12px;
+        min-height: 120px;
+      }
+      .a {
+        grid-column: span 7;
+        min-height: 230px;
+        background:
+          linear-gradient(120deg, rgba(24, 33, 8, .18), rgba(24, 33, 8, .08)),
+          url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80") center/cover;
+        color: #fff;
+      }
+      .b { grid-column: span 5; min-height: 230px; }
+      .c, .d, .e { grid-column: span 4; }
+      .f { grid-column: span 8; min-height: 180px; }
+      .g { grid-column: span 4; min-height: 180px; background: linear-gradient(160deg, #f4f9de, #fff); }
+      .btn { border: 0; border-radius: 999px; padding: 9px 14px; background: var(--accent); color: #fff; font-weight: 700; }
+      p { color: var(--muted); }
+      .a p { color: #eaf7d5; }
+      .extra { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: #fff; }
+      .extra ul { margin: 8px 0 0; color: var(--muted); }
+      @media (max-width: 900px) {
+        .grid { grid-template-columns: 1fr; }
+        .tile, .a, .b, .c, .d, .e, .f, .g { grid-column: span 1; min-height: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <span class="tag">CREATIVE FRONTEND / 2026</span>
+        <button class="btn">Hire me</button>
+      </header>
+      <h1>Interfaces with personality, clarity and conversion intent.</h1>
+      <section class="grid">
+        <article class="tile a"><h3>Case Study: SaaS Onboarding</h3><p>Reduced drop-off by 21% with redesign of activation journey.</p></article>
+        <article class="tile b"><h3>Case Study: Ecommerce PDP</h3><p>Improved add-to-cart rate using visual hierarchy and trust modules.</p></article>
+        <article class="tile c"><h3>Design System</h3><p>Tokens, spacing, components and content rules.</p></article>
+        <article class="tile d"><h3>Motion</h3><p>Meaningful transitions for state changes and storytelling.</p></article>
+        <article class="tile e"><h3>Accessibility</h3><p>Keyboard-first and contrast-safe UI foundations.</p></article>
+        <article class="tile f"><h3>About</h3><p>Frontend developer focused on premium landing pages and product interfaces.</p></article>
+        <article class="tile g"><h3>Contact</h3><p>hello@studio.dev</p></article>
+      </section>
+      <section class="extra">
+        <h3>Servicios</h3>
+        <ul>
+          <li>Landing pages de alta conversion.</li>
+          <li>UI para dashboards SaaS y producto interno.</li>
+          <li>Frontend handoff con tokens y componentes reutilizables.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+  </html>

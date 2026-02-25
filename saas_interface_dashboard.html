@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaaS Interface Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f4f4ff;
+        --panel: #ffffff;
+        --ink: #1c1b3a;
+        --muted: #66668f;
+        --line: #dedeef;
+        --brand: #5b4df1;
+        --good: #0f9f6e;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Outfit", sans-serif; }
+      .app { display: grid; grid-template-columns: 240px 1fr; min-height: 100vh; }
+      .sidebar {
+        background: linear-gradient(180deg, #231f4d, #1b1840);
+        color: #ecebff;
+        padding: 20px 14px;
+      }
+      .brand { font-weight: 700; margin-bottom: 20px; letter-spacing: 0.03em; }
+      .nav a {
+        display: block;
+        text-decoration: none;
+        color: #ecebff;
+        opacity: 0.88;
+        margin: 6px 0;
+        border-radius: 10px;
+        padding: 9px 10px;
+      }
+      .nav a.active, .nav a:hover { background: rgba(255, 255, 255, 0.12); opacity: 1; }
+      .main { padding: 22px; }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .btn {
+        border: 0;
+        border-radius: 10px;
+        background: var(--brand);
+        color: #fff;
+        padding: 10px 14px;
+        font-weight: 700;
+      }
+      .kpis {
+        margin-top: 16px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 10px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 14px;
+      }
+      .kpi-value { font-size: 1.5rem; font-weight: 700; }
+      .layout {
+        margin-top: 12px;
+        display: grid;
+        grid-template-columns: 1.4fr 0.8fr;
+        gap: 12px;
+      }
+      .ops-photo {
+        height: 140px;
+        border-radius: 12px;
+        margin-bottom: 12px;
+        background:
+          linear-gradient(135deg, rgba(33, 26, 67, .25), rgba(33, 26, 67, .05)),
+          url("https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1200&q=80") center/cover;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+      }
+      th, td {
+        border-bottom: 1px solid var(--line);
+        text-align: left;
+        padding: 10px 8px;
+      }
+      th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+      .badge {
+        font-size: 12px;
+        border-radius: 999px;
+        padding: 4px 8px;
+        background: #dcfce7;
+        color: #166534;
+      }
+      .activity li { margin: 10px 0; color: var(--muted); }
+      .foot-grid {
+        margin-top: 12px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+      @media (max-width: 960px) {
+        .app { grid-template-columns: 1fr; }
+        .sidebar { display: none; }
+        .layout { grid-template-columns: 1fr; }
+        .foot-grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">CONTROL PLANE</div>
+        <nav class="nav">
+          <a href="#" class="active">Overview</a>
+          <a href="#">Tenants</a>
+          <a href="#">Users</a>
+          <a href="#">Billing</a>
+          <a href="#">Audit Logs</a>
+          <a href="#">Settings</a>
+        </nav>
+      </aside>
+      <main class="main">
+        <div class="top">
+          <div>
+            <h1 style="margin: 0 0 6px">Dashboard de Operacion</h1>
+            <small style="color: var(--muted)">Estado general de tenants y eventos criticos</small>
+          </div>
+          <button class="btn">Crear Tenant</button>
+        </div>
+
+        <section class="kpis">
+          <article class="card"><small>MRR</small><div class="kpi-value">$84,200</div><small style="color: var(--good)">+8.2% mes</small></article>
+          <article class="card"><small>Tenants Activos</small><div class="kpi-value">138</div><small style="color: var(--good)">+12 nuevos</small></article>
+          <article class="card"><small>API Success</small><div class="kpi-value">99.96%</div><small style="color: var(--good)">SLA cumplido</small></article>
+          <article class="card"><small>Incidentes</small><div class="kpi-value">2</div><small style="color: #b45309">1 en investigacion</small></article>
+        </section>
+
+        <section class="layout">
+          <article class="card">
+            <h3 style="margin-top: 0">Tenants recientes</h3>
+            <table>
+              <thead><tr><th>Tenant</th><th>Plan</th><th>Estado</th><th>Usuarios</th></tr></thead>
+              <tbody>
+                <tr><td>Acme Corp</td><td>Enterprise</td><td><span class="badge">Activo</span></td><td>42</td></tr>
+                <tr><td>Nova Retail</td><td>Growth</td><td><span class="badge">Activo</span></td><td>17</td></tr>
+                <tr><td>Blue Studio</td><td>Starter</td><td><span class="badge">Activo</span></td><td>6</td></tr>
+                <tr><td>Green Labs</td><td>Growth</td><td><span class="badge">Activo</span></td><td>11</td></tr>
+              </tbody>
+            </table>
+          </article>
+          <article class="card">
+            <h3 style="margin-top: 0">Actividad</h3>
+            <div class="ops-photo"></div>
+            <ul class="activity">
+              <li>Se emitio nueva API key para Nova Retail.</li>
+              <li>Deploy exitoso de servicio de billing.</li>
+              <li>Retry automatico aplicado a 12 eventos fallidos.</li>
+              <li>Alerta de latencia cerrada en us-east-1.</li>
+            </ul>
+          </article>
+        </section>
+        <section class="foot-grid">
+          <article class="card"><h4>Roadmap Q2</h4><p style="color: var(--muted)">Feature flags, tenant billing v2 y reportes avanzados.</p></article>
+          <article class="card"><h4>Riesgos</h4><p style="color: var(--muted)">Latencia en jobs batch y picos de API en horario de cierre.</p></article>
+          <article class="card"><h4>Siguiente accion</h4><p style="color: var(--muted)">Activar autoscaling para workers y cache de reportes.</p></article>
+        </section>
+      </main>
+    </div>
+  </body>
+  </html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Legal Services Corporate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Literata:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f5f8ff;
+        --ink: #1b2436;
+        --muted: #54627b;
+        --line: #d4deef;
+        --accent: #334155;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Source Sans 3", sans-serif; }
+      .wrap { width: min(1080px, 92%); margin: 0 auto; }
+      nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; }
+      .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 20px; align-items: center; min-height: 64vh; }
+      h1 { font-family: "Literata", serif; font-size: clamp(2rem, 5vw, 3.4rem); margin: 0 0 10px; line-height: 1.06; }
+      .sub { color: var(--muted); max-width: 58ch; }
+      .cta { border: 0; border-radius: 8px; background: var(--accent); color: #fff; padding: 11px 15px; font-weight: 700; }
+      .panel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+      .briefing {
+        height: 120px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        background:
+          linear-gradient(140deg, rgba(19, 29, 46, .3), rgba(19, 29, 46, .1)),
+          url("https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80") center/cover;
+      }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin: 20px 0 50px; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+      .timeline { margin-bottom: 50px; }
+      .timeline li { margin: 8px 0; color: var(--muted); }
+      @media (max-width: 860px) { .hero { grid-template-columns: 1fr; min-height: auto; } }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <nav>
+        <strong>CASTILLO & PARTNERS</strong>
+        <button class="cta">Solicitar consulta</button>
+      </nav>
+      <section class="hero">
+        <article>
+          <h1>Asesoria legal estrategica para empresas en crecimiento.</h1>
+          <p class="sub">Template corporativo para firma legal, consultoria regulatoria o despacho de compliance.</p>
+        </article>
+        <aside class="panel">
+          <div class="briefing"></div>
+          <h3 style="margin-top: 0">Practice Areas</h3>
+          <p>Corporate Law</p>
+          <p>Mergers & Acquisitions</p>
+          <p>Data Privacy & Compliance</p>
+          <p>Labor and Commercial Litigation</p>
+        </aside>
+      </section>
+      <section class="grid">
+        <article class="card"><h4>95%</h4><p>Retention en contratos de asesoria anual.</p></article>
+        <article class="card"><h4>220+</h4><p>Operaciones corporativas cerradas.</p></article>
+        <article class="card"><h4>24h</h4><p>Tiempo medio de respuesta para clientes enterprise.</p></article>
+        <article class="card"><h4>ISO-ready</h4><p>Procesos orientados a auditoria y trazabilidad documental.</p></article>
+      </section>
+      <section class="timeline">
+        <h3>Proceso de atencion</h3>
+        <ul>
+          <li>1) Diagnostico legal inicial y mapa de riesgos.</li>
+          <li>2) Estrategia contractual y plan de mitigacion.</li>
+          <li>3) Seguimiento mensual con reportes ejecutivos.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+  </html>
